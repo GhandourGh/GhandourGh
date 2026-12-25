@@ -4,7 +4,7 @@
 
 I'm an **MSc Artificial Intelligence student at ECE Paris** building practical AI products and reliable software. My current focus is **[NEXU](https://nexu.studio)**, where I explore how agents and automation can solve real business problems.
 
-**Open to a 5–6 month AI / software internship from April 2027 onward** · Paris, France
+**Open to a 6 month AI / software internship from April 2027 onward** · Paris, France
 
 [Portfolio](https://ghandourgh.vercel.app) · [LinkedIn](https://linkedin.com/in/ghandourgh/) · [NEXU](https://nexu.studio) · [Email](mailto:gghandour03@gmail.com)
 
