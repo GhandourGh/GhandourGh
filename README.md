@@ -1,9 +1,9 @@
 <a href="https://ghandourgh.vercel.app"><picture><source media="(max-width: 600px)" srcset="assets/banner-small.svg"><img src="assets/banner.svg" alt="Ghandour Ghandour. I build AI products that do real work. Open to internships from April 2027." width="100%"></picture></a>
 
 <p align="center">
-  <a href="https://ghandourgh.vercel.app"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/btn-portfolio-dark.svg"><img src="assets/btn-portfolio-light.svg" alt="See my work" height="38"></picture></a>&nbsp;
-  <a href="https://linkedin.com/in/ghandourgh/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/btn-linkedin-dark.svg"><img src="assets/btn-linkedin-light.svg" alt="LinkedIn" height="38"></picture></a>&nbsp;
-  <a href="mailto:gghandour03@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/btn-email-dark.svg"><img src="assets/btn-email-light.svg" alt="Email me" height="38"></picture></a>
+  <a href="https://ghandourgh.vercel.app"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/btn-portfolio-dark.svg"><img src="assets/btn-portfolio-light.svg" alt="See my work" height="36"></picture></a>&nbsp;
+  <a href="https://linkedin.com/in/ghandourgh/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/btn-linkedin-dark.svg"><img src="assets/btn-linkedin-light.svg" alt="LinkedIn" height="36"></picture></a>&nbsp;
+  <a href="mailto:gghandour03@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/btn-email-dark.svg"><img src="assets/btn-email-light.svg" alt="Email me" height="36"></picture></a>
 </p>
 
 I'm finishing an MSc in Artificial Intelligence at ECE Paris. I take models past the notebook and into products people can use, with the API, the interface and the checks around them.
