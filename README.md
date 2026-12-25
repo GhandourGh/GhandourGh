@@ -1,4 +1,4 @@
-<a href="https://ghandourgh.vercel.app"><picture><source media="(max-width: 600px)" srcset="assets/banner-small.svg"><img src="assets/banner.svg" alt="Ghandour Ghandour. I build AI products that do real work. Open to internships from April 2027." width="100%"></picture></a>
+<a href="https://ghandourgh.vercel.app"><picture><source media="(max-width: 600px)" srcset="assets/banner-small.svg"><img src="assets/banner.svg" alt="Ghandour Ghandour. I build AI products that do real work. MSc AI, ECE Paris." width="100%"></picture></a>
 
 <p align="center">
   <a href="https://ghandourgh.vercel.app"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/btn-portfolio-dark.svg"><img src="assets/btn-portfolio-light.svg" alt="See my work" height="36"></picture></a>&nbsp;
@@ -8,7 +8,7 @@
 
 I'm finishing an MSc in Artificial Intelligence at ECE Paris. I take models past the notebook and into products people can use, with the API, the interface and the checks around them.
 
-I'm looking for a **6-month end-of-studies internship from April 2027**, in Paris or hybrid, in AI engineering, applied ML or data products. I'm also the founder of [NEXU](https://nexu.studio).
+My work covers AI engineering, applied machine learning and data products. I'm based in Paris, and I'm the founder of [NEXU](https://nexu.studio).
 
 ## Selected work
 
@@ -37,4 +37,4 @@ I'm looking for a **6-month end-of-studies internship from April 2027**, in Pari
 
 I speak Arabic, English and Spanish, and I'm learning French.
 
-<a href="mailto:gghandour03@gmail.com"><img src="assets/contact.svg" alt="Need an AI intern from April 2027? Email me." width="100%"></a>
+<a href="mailto:gghandour03@gmail.com"><img src="assets/contact.svg" alt="Building with AI? Let's talk. Email me." width="100%"></a>
