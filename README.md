@@ -1,12 +1,16 @@
-<img src="assets/nexu-banner.svg" alt="Ghandour Ghandour — Applied AI, thoughtful systems, useful products" width="100%">
+<img src="assets/banner.svg" alt="Ghandour Ghandour. I build AI products that do real work. MSc AI, ECE Paris." width="100%">
+
+<p align="center">
+  <a href="https://ghandourgh.vercel.app"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/btn-portfolio-dark.svg"><img src="assets/btn-portfolio-light.svg" alt="See my work" height="44"></picture></a>&nbsp;
+  <a href="https://linkedin.com/in/ghandourgh/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/btn-linkedin-dark.svg"><img src="assets/btn-linkedin-light.svg" alt="LinkedIn" height="44"></picture></a>&nbsp;
+  <a href="mailto:gghandour03@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/btn-email-dark.svg"><img src="assets/btn-email-light.svg" alt="Email me" height="44"></picture></a>
+</p>
 
 ### Hi, I'm Ghandour.
 
 I'm an **MSc Artificial Intelligence student at ECE Paris** building practical AI products and reliable software. My current focus is **[NEXU](https://nexu.studio)**, where I explore how agents and automation can solve real business problems.
 
 **Open to a 6 month AI / software internship from April 2027 onward** · Paris, France
-
-[Portfolio](https://ghandourgh.vercel.app) · [LinkedIn](https://linkedin.com/in/ghandourgh/) · [NEXU](https://nexu.studio) · [Email](mailto:gghandour03@gmail.com)
 
 ---
 
