@@ -1,8 +1,4 @@
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="assets/banner-light.svg">
-  <img alt="Ghandour Ghandour — Applied AI, thoughtful systems, useful products" src="assets/banner-light.svg" width="100%">
-</picture>
+<img src="assets/banner-dark.svg" alt="Ghandour Ghandour — Applied AI, thoughtful systems, useful products" width="100%">
 
 ### Hi, I'm Ghandour.
 
