@@ -1,4 +1,4 @@
-<img src="assets/banner-dark.svg" alt="Ghandour Ghandour — Applied AI, thoughtful systems, useful products" width="100%">
+<img src="assets/nexu-banner.svg" alt="Ghandour Ghandour — Applied AI, thoughtful systems, useful products" width="100%">
 
 ### Hi, I'm Ghandour.
 
