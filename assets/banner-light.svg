@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320" role="img" aria-labelledby="title desc">
+<title id="title">Ghandour Ghandour — applied AI and product engineering</title><desc id="desc">Pale blue banner with a geometric network and a compact technology line.</desc>
+<defs><linearGradient id="bg" x2="1" y2="1"><stop stop-color="#f5fafb"/><stop offset="1" stop-color="#e8f0fb"/></linearGradient><linearGradient id="a" x2="1" y2=".5"><stop stop-color="#0e9c91"/><stop offset="1" stop-color="#466dd0"/></linearGradient><radialGradient id="glow"><stop stop-color="#30a8bd" stop-opacity=".15"/><stop offset="1" stop-color="#30a8bd" stop-opacity="0"/></radialGradient></defs>
+<rect width="1200" height="320" rx="24" fill="url(#bg)"/><circle cx="958" cy="150" r="250" fill="url(#glow)"/>
+<g fill="none" stroke="#3d819e" stroke-opacity=".32" stroke-width="1.5"><path d="M760 78 896 40 1044 104 1130 40M760 78 831 185 964 144 1044 104 1140 235M831 185 938 263 1081 231 1140 235M896 40 964 144 1081 231"/><circle cx="964" cy="144" r="95"/><circle cx="964" cy="144" r="145" stroke-dasharray="3 12"/></g>
+<g fill="#218d9e"><circle cx="760" cy="78" r="5"/><circle cx="896" cy="40" r="4"/><circle cx="831" cy="185" r="6"/><circle cx="964" cy="144" r="9"/><circle cx="1044" cy="104" r="5"/><circle cx="1081" cy="231" r="6"/><circle cx="938" cy="263" r="4"/><circle cx="1140" cy="235" r="4"/></g>
+<rect x="56" y="46" width="7" height="28" rx="3.5" fill="url(#a)"/><text x="78" y="67" fill="#087d7b" font-family="Arial,Helvetica,sans-serif" font-size="16" font-weight="700" letter-spacing="3">BUILDING USEFUL INTELLIGENCE</text>
+<text x="56" y="149" fill="#152b44" font-family="Arial,Helvetica,sans-serif" font-size="52" font-weight="700">Ghandour Ghandour</text><text x="58" y="193" fill="#3d5771" font-family="Arial,Helvetica,sans-serif" font-size="23">Applied AI  /  Automation  /  Product engineering</text>
+<path d="M57 225h515" stroke="#a4b9c9"/><text x="58" y="264" fill="#4a6680" font-family="Arial,Helvetica,sans-serif" font-size="16" letter-spacing="1">PYTHON   ·   TYPESCRIPT   ·   REACT   ·   AZURE</text>
+</svg>
